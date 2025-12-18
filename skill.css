@@ -1,0 +1,48 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    margin: 0;
+    background-color: blue;
+}
+
+.header {
+    text-align: center;
+    background-color: red;
+    color: white;
+    padding: 20px;
+}
+
+.profile-pic {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+}
+
+.content {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+
+.main {
+    background: white;
+    padding: 20px;
+    flex: 1;
+    border-radius: 5px;
+}
+
+.footer {
+    text-align: center;
+    background-color: green;
+    color: pink;
+    padding: 10px;
+}
+
+@media (max-width: 600px) {
+    .content {
+        flex-direction: column;
+    }
+}
